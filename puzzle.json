@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Ossos do corpo humano",
+      "tema": "Palavras que completam a expressão \"Pão de ___\"",
       "palavras": [
-        "Bigorna",
-        "Estribo",
-        "Martelo",
-        "Rádio"
+        "Açúcar",
+        "Ló",
+        "Mel",
+        "Queijo"
       ]
     },
     {
-      "tema": "Ferramentas manuais",
+      "tema": "Coisas que possuem dentes",
       "palavras": [
-        "Alicate",
-        "Plaina",
-        "Serrote",
-        "Trena"
+        "Alho",
+        "Engrenagem",
+        "Pente",
+        "Serrote"
       ]
     },
     {
-      "tema": "Equipamentos de montaria",
+      "tema": "Capitais brasileiras que também são palavras comuns",
       "palavras": [
-        "Chicote",
-        "Espora",
-        "Rédea",
-        "Sela"
+        "Natal",
+        "Palmas",
+        "Salvador",
+        "Vitória"
       ]
     },
     {
-      "tema": "Meios de comunicação em massa",
+      "tema": "Instrumentos de percussão com nomes de duplo sentido",
       "palavras": [
-        "Internet",
-        "Jornal",
-        "Revista",
-        "Televisão"
+        "Caixa",
+        "Prato",
+        "Surdo",
+        "Triângulo"
       ]
     }
   ],
-  "data": "2026-11-21"
+  "data": "2026-11-28"
 }
