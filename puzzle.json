@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Palavras que completam a expressão \"Pão de ___\"",
+      "tema": "Dribles do futebol brasileiro",
       "palavras": [
-        "Açúcar",
-        "Ló",
-        "Mel",
-        "Queijo"
+        "Caneta",
+        "Chapéu",
+        "Elástico",
+        "Lambreta"
       ]
     },
     {
-      "tema": "Coisas que possuem dentes",
+      "tema": "Cortes de carne bovina",
       "palavras": [
-        "Alho",
-        "Engrenagem",
-        "Pente",
-        "Serrote"
+        "Cupim",
+        "Lagarto",
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "Capitais brasileiras que também são palavras comuns",
+      "tema": "Veículos leves de duas rodas",
       "palavras": [
-        "Natal",
-        "Palmas",
-        "Salvador",
-        "Vitória"
+        "Bicicleta",
+        "Mobilete",
+        "Patinete",
+        "Vespa"
       ]
     },
     {
-      "tema": "Instrumentos de percussão com nomes de duplo sentido",
+      "tema": "Itens de armarinho e costura",
       "palavras": [
-        "Caixa",
-        "Prato",
-        "Surdo",
-        "Triângulo"
+        "Agulha",
+        "Botão",
+        "Linha",
+        "Zíper"
       ]
     }
   ],
-  "data": "2026-11-28"
+  "data": "2026-11-29"
 }
