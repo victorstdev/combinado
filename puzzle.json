@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Dribles do futebol brasileiro",
+      "tema": "Palíndromos",
       "palavras": [
-        "Caneta",
-        "Chapéu",
-        "Elástico",
-        "Lambreta"
+        "Arara",
+        "Osso",
+        "Radar",
+        "Reviver"
       ]
     },
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Gírias para problema ou complicação",
       "palavras": [
-        "Cupim",
-        "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Abacaxi",
+        "Bucha",
+        "Pepino",
+        "Rolo"
       ]
     },
     {
-      "tema": "Veículos leves de duas rodas",
+      "tema": "Ritmos e danças tradicionais brasileiras",
       "palavras": [
-        "Bicicleta",
-        "Mobilete",
-        "Patinete",
-        "Vespa"
+        "Ciranda",
+        "Coco",
+        "Frevo",
+        "Maracatu"
       ]
     },
     {
-      "tema": "Itens de armarinho e costura",
+      "tema": "Aves nativas do Brasil",
       "palavras": [
-        "Agulha",
-        "Botão",
-        "Linha",
-        "Zíper"
+        "Carcará",
+        "Jacu",
+        "Tucano",
+        "Tuiuiú"
       ]
     }
   ],
-  "data": "2026-11-29"
+  "data": "2026-11-30"
 }
