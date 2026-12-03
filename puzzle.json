@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Palíndromos",
+      "tema": "Cortes bovinos que têm nomes de outros animais",
+      "palavras": [
+        "Cupim",
+        "Lagarto",
+        "Patinho",
+        "Peixinho"
+      ]
+    },
+    {
+      "tema": "Animais que estampam cédulas do Real",
       "palavras": [
         "Arara",
-        "Osso",
-        "Radar",
-        "Reviver"
+        "Garça",
+        "Garoupa",
+        "Tartaruga"
       ]
     },
     {
-      "tema": "Gírias para problema ou complicação",
+      "tema": "Termos que completam a expressão \"___ de ferro\"",
       "palavras": [
-        "Abacaxi",
-        "Bucha",
-        "Pepino",
-        "Rolo"
+        "Cortina",
+        "Dama",
+        "Mão",
+        "Pulmão"
       ]
     },
     {
-      "tema": "Ritmos e danças tradicionais brasileiras",
+      "tema": "Partes da estrutura física de um livro",
       "palavras": [
-        "Ciranda",
-        "Coco",
-        "Frevo",
-        "Maracatu"
-      ]
-    },
-    {
-      "tema": "Aves nativas do Brasil",
-      "palavras": [
-        "Carcará",
-        "Jacu",
-        "Tucano",
-        "Tuiuiú"
+        "Guarda",
+        "Lombada",
+        "Miolo",
+        "Orelha"
       ]
     }
   ],
-  "data": "2026-11-30"
+  "data": "2026-12-03"
 }
