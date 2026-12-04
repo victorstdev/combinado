@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes bovinos que têm nomes de outros animais",
+      "tema": "Cortes de carne bovina",
       "palavras": [
-        "Cupim",
+        "Acém",
         "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Maminha",
+        "Patinho"
       ]
     },
     {
-      "tema": "Animais que estampam cédulas do Real",
+      "tema": "Ferramentas e equipamentos de oficina",
       "palavras": [
-        "Arara",
-        "Garça",
-        "Garoupa",
-        "Tartaruga"
+        "Esmeril",
+        "Macaco",
+        "Morsa",
+        "Torquês"
       ]
     },
     {
-      "tema": "Termos que completam a expressão \"___ de ferro\"",
+      "tema": "Jogos de cartas populares no Brasil",
       "palavras": [
-        "Cortina",
-        "Dama",
-        "Mão",
-        "Pulmão"
+        "Buraco",
+        "Sueca",
+        "Tranca",
+        "Truco"
       ]
     },
     {
-      "tema": "Partes da estrutura física de um livro",
+      "tema": "Tipos de queijo",
       "palavras": [
-        "Guarda",
-        "Lombada",
-        "Miolo",
-        "Orelha"
+        "Canastra",
+        "Coalho",
+        "Minas",
+        "Prato"
       ]
     }
   ],
-  "data": "2026-12-03"
+  "data": "2026-12-04"
 }
