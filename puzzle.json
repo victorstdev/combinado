@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Cortes bovinos batizados com nomes de animais",
       "palavras": [
-        "Acém",
+        "Cupim",
         "Lagarto",
-        "Maminha",
-        "Patinho"
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "Ferramentas e equipamentos de oficina",
+      "tema": "Apelidos de clubes de futebol brasileiros",
       "palavras": [
-        "Esmeril",
-        "Macaco",
-        "Morsa",
-        "Torquês"
+        "Coelho",
+        "Galo",
+        "Leão",
+        "Peixe"
       ]
     },
     {
-      "tema": "Jogos de cartas populares no Brasil",
+      "tema": "Instrumentos de percussão do samba com outros significados",
       "palavras": [
-        "Buraco",
-        "Sueca",
-        "Tranca",
-        "Truco"
+        "Caixa",
+        "Cuíca",
+        "Prato",
+        "Surdo"
       ]
     },
     {
-      "tema": "Tipos de queijo",
+      "tema": "Formatos de macarrão",
       "palavras": [
-        "Canastra",
-        "Coalho",
-        "Minas",
-        "Prato"
+        "Caracol",
+        "Gravata",
+        "Ninho",
+        "Parafuso"
       ]
     }
   ],
-  "data": "2026-12-04"
+  "data": "2026-12-05"
 }
