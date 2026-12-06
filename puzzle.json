@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes bovinos batizados com nomes de animais",
+      "tema": "Cortes de carne bovina",
       "palavras": [
         "Cupim",
+        "Fraldinha",
         "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Patinho"
       ]
     },
     {
-      "tema": "Apelidos de clubes de futebol brasileiros",
+      "tema": "Municípios de Minas Gerais",
       "palavras": [
+        "Campanha",
+        "Formiga",
+        "Machado",
+        "Passos"
+      ]
+    },
+    {
+      "tema": "Sobrenomes de escritores brasileiros",
+      "palavras": [
+        "Anjos",
         "Coelho",
-        "Galo",
-        "Leão",
-        "Peixe"
+        "Ramos",
+        "Rosa"
       ]
     },
     {
-      "tema": "Instrumentos de percussão do samba com outros significados",
+      "tema": "Itens de cuidados e enxoval de bebê",
       "palavras": [
-        "Caixa",
-        "Cuíca",
-        "Prato",
-        "Surdo"
-      ]
-    },
-    {
-      "tema": "Formatos de macarrão",
-      "palavras": [
-        "Caracol",
-        "Gravata",
-        "Ninho",
-        "Parafuso"
+        "Babador",
+        "Chocalho",
+        "Chupeta",
+        "Mamadeira"
       ]
     }
   ],
-  "data": "2026-12-05"
+  "data": "2026-12-06"
 }
