@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Posições de jogadores no futebol",
       "palavras": [
-        "Cupim",
-        "Fraldinha",
-        "Lagarto",
-        "Patinho"
+        "Lateral",
+        "Meia",
+        "Ponta",
+        "Volante"
       ]
     },
     {
-      "tema": "Termos para fraudes ou irregularidades no Brasil",
+      "tema": "Controles de condução de um automóvel",
       "palavras": [
-        "Fantasma",
-        "Gato",
-        "Jabuti",
-        "Laranja"
+        "Acelerador",
+        "Câmbio",
+        "Embreagem",
+        "Freio"
       ]
     },
     {
-      "tema": "Dribles no futebol",
+      "tema": "Acidentes geográficos litorâneos",
       "palavras": [
-        "Caneta",
-        "Chapéu",
-        "Elástico",
-        "Lambreta"
+        "Baía",
+        "Cabo",
+        "Enseada",
+        "Golfo"
       ]
     },
     {
-      "tema": "Partes de uma camisa",
+      "tema": "Acessórios de vestuário",
       "palavras": [
-        "Bolso",
-        "Colarinho",
-        "Manga",
-        "Punho"
+        "Cachecol",
+        "Cinto",
+        "Gravata",
+        "Luva"
       ]
     }
   ],
-  "data": "2026-12-09"
+  "data": "2026-12-11"
 }
