@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Posições de jogadores no futebol",
+      "tema": "Nomes de moedas",
       "palavras": [
-        "Lateral",
-        "Meia",
-        "Ponta",
-        "Volante"
+        "Coroa",
+        "Cruzeiro",
+        "Franco",
+        "Real"
       ]
     },
     {
-      "tema": "Controles de condução de um automóvel",
+      "tema": "Grandes clubes do futebol brasileiro",
       "palavras": [
-        "Acelerador",
-        "Câmbio",
-        "Embreagem",
-        "Freio"
+        "Flamengo",
+        "Grêmio",
+        "Palmeiras",
+        "Santos"
       ]
     },
     {
-      "tema": "Acidentes geográficos litorâneos",
+      "tema": "Símbolos e insígnias da realeza",
       "palavras": [
-        "Baía",
-        "Cabo",
-        "Enseada",
-        "Golfo"
+        "Brasão",
+        "Cetro",
+        "Manto",
+        "Trono"
       ]
     },
     {
-      "tema": "Acessórios de vestuário",
+      "tema": "Adjetivos para quem se expressa sem rodeios",
       "palavras": [
-        "Cachecol",
-        "Cinto",
-        "Gravata",
-        "Luva"
+        "Aberto",
+        "Direto",
+        "Sincero",
+        "Transparente"
       ]
     }
   ],
-  "data": "2026-12-11"
+  "data": "2026-12-12"
 }
