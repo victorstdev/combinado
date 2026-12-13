@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Nomes de moedas",
+      "tema": "Cidades mineiras que são substantivos comuns",
       "palavras": [
-        "Coroa",
-        "Cruzeiro",
-        "Franco",
-        "Real"
+        "Formiga",
+        "Lavras",
+        "Machado",
+        "Passos"
       ]
     },
     {
-      "tema": "Grandes clubes do futebol brasileiro",
+      "tema": "Ferramentas manuais de marcenaria e corte",
       "palavras": [
-        "Flamengo",
-        "Grêmio",
-        "Palmeiras",
-        "Santos"
+        "Formão",
+        "Lima",
+        "Plaina",
+        "Serra"
       ]
     },
     {
-      "tema": "Símbolos e insígnias da realeza",
+      "tema": "Partes da estrutura física de um livro",
       "palavras": [
-        "Brasão",
-        "Cetro",
-        "Manto",
-        "Trono"
+        "Guarda",
+        "Lombada",
+        "Miolo",
+        "Orelha"
       ]
     },
     {
-      "tema": "Adjetivos para quem se expressa sem rodeios",
+      "tema": "Cortes tradicionais de carne bovina",
       "palavras": [
-        "Aberto",
-        "Direto",
-        "Sincero",
-        "Transparente"
+        "Cupim",
+        "Lagarto",
+        "Músculo",
+        "Patinho"
       ]
     }
   ],
-  "data": "2026-12-12"
+  "data": "2026-12-13"
 }
