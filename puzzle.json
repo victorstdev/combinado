@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cidades mineiras que são substantivos comuns",
+      "tema": "Gírias brasileiras para dinheiro",
       "palavras": [
-        "Formiga",
-        "Lavras",
-        "Machado",
-        "Passos"
+        "Cascalho",
+        "Conto",
+        "Pau",
+        "Prata"
       ]
     },
     {
-      "tema": "Ferramentas manuais de marcenaria e corte",
+      "tema": "Nomes de peixes",
       "palavras": [
-        "Formão",
-        "Lima",
-        "Plaina",
-        "Serra"
+        "Espada",
+        "Namorado",
+        "Pintado",
+        "Traíra"
       ]
     },
     {
-      "tema": "Partes da estrutura física de um livro",
+      "tema": "Partes físicas de um livro",
       "palavras": [
-        "Guarda",
+        "Folha",
         "Lombada",
         "Miolo",
         "Orelha"
       ]
     },
     {
-      "tema": "Cortes tradicionais de carne bovina",
+      "tema": "Termos anatômicos usados metaforicamente em objetos",
       "palavras": [
-        "Cupim",
-        "Lagarto",
-        "Músculo",
-        "Patinho"
+        "Boca",
+        "Braço",
+        "Dente",
+        "Pé"
       ]
     }
   ],
-  "data": "2026-12-13"
+  "data": "2026-12-14"
 }
