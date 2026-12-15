@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Gírias brasileiras para dinheiro",
+      "tema": "Cortes de carne bovina homônimos de animais",
       "palavras": [
-        "Cascalho",
-        "Conto",
-        "Pau",
-        "Prata"
+        "Cupim",
+        "Lagarto",
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "Nomes de peixes",
+      "tema": "Acidentes geográficos que também são termos anatômicos",
       "palavras": [
-        "Espada",
-        "Namorado",
-        "Pintado",
-        "Traíra"
-      ]
-    },
-    {
-      "tema": "Partes físicas de um livro",
-      "palavras": [
-        "Folha",
-        "Lombada",
-        "Miolo",
-        "Orelha"
-      ]
-    },
-    {
-      "tema": "Termos anatômicos usados metaforicamente em objetos",
-      "palavras": [
-        "Boca",
         "Braço",
-        "Dente",
-        "Pé"
+        "Crista",
+        "Espinhaço",
+        "Garganta"
+      ]
+    },
+    {
+      "tema": "Golpes tradicionais da capoeira",
+      "palavras": [
+        "Bênção",
+        "Martelo",
+        "Rasteira",
+        "Tesoura"
+      ]
+    },
+    {
+      "tema": "Palavras que completam a expressão 'Rabo de ___'",
+      "palavras": [
+        "Foguete",
+        "Galo",
+        "Palha",
+        "Saia"
       ]
     }
   ],
-  "data": "2026-12-14"
+  "data": "2026-12-15"
 }
