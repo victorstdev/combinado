@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina homônimos de animais",
+      "tema": "Gírias brasileiras para dinheiro",
       "palavras": [
-        "Cupim",
+        "Barão",
+        "Cascalho",
+        "Conto",
+        "Prata"
+      ]
+    },
+    {
+      "tema": "Cortes de carne bovina",
+      "palavras": [
+        "Acém",
         "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Maminha",
+        "Patinho"
       ]
     },
     {
-      "tema": "Acidentes geográficos que também são termos anatômicos",
+      "tema": "Coisas que possuem dentes",
       "palavras": [
-        "Braço",
-        "Crista",
-        "Espinhaço",
-        "Garganta"
+        "Alho",
+        "Engrenagem",
+        "Pente",
+        "Zíper"
       ]
     },
     {
-      "tema": "Golpes tradicionais da capoeira",
+      "tema": "Mudam de significado conforme o gênero (o/a)",
       "palavras": [
-        "Bênção",
-        "Martelo",
-        "Rasteira",
-        "Tesoura"
-      ]
-    },
-    {
-      "tema": "Palavras que completam a expressão 'Rabo de ___'",
-      "palavras": [
-        "Foguete",
-        "Galo",
-        "Palha",
-        "Saia"
+        "Capital",
+        "Grama",
+        "Guia",
+        "Moral"
       ]
     }
   ],
-  "data": "2026-12-15"
+  "data": "2026-12-16"
 }
