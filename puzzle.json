@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Gírias brasileiras para dinheiro",
+      "tema": "Cortes de carne bovina com nomes de animais",
       "palavras": [
-        "Barão",
-        "Cascalho",
-        "Conto",
-        "Prata"
-      ]
-    },
-    {
-      "tema": "Cortes de carne bovina",
-      "palavras": [
-        "Acém",
+        "Cupim",
         "Lagarto",
-        "Maminha",
-        "Patinho"
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "Coisas que possuem dentes",
+      "tema": "Animais estampados nas cédulas de Real",
       "palavras": [
-        "Alho",
-        "Engrenagem",
-        "Pente",
-        "Zíper"
+        "Arara",
+        "Garça",
+        "Onça",
+        "Tartaruga"
       ]
     },
     {
-      "tema": "Mudam de significado conforme o gênero (o/a)",
+      "tema": "Partes da estrutura física de um livro",
       "palavras": [
-        "Capital",
-        "Grama",
-        "Guia",
-        "Moral"
+        "Guarda",
+        "Lombada",
+        "Miolo",
+        "Orelha"
+      ]
+    },
+    {
+      "tema": "Gírias que significam algo muito fácil",
+      "palavras": [
+        "Baba",
+        "Canja",
+        "Sopa",
+        "Teta"
       ]
     }
   ],
-  "data": "2026-12-16"
+  "data": "2026-12-17"
 }
