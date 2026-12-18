@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina com nomes de animais",
+      "tema": "Gírias brasileiras para algo excelente ou de qualidade",
       "palavras": [
-        "Cupim",
-        "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Bala",
+        "Fino",
+        "Joia",
+        "Massa"
       ]
     },
     {
-      "tema": "Animais estampados nas cédulas de Real",
+      "tema": "Doces tradicionais brasileiros que também têm outros significados",
       "palavras": [
-        "Arara",
-        "Garça",
-        "Onça",
-        "Tartaruga"
+        "Beijinho",
+        "Brigadeiro",
+        "Sonho",
+        "Suspiro"
       ]
     },
     {
-      "tema": "Partes da estrutura física de um livro",
+      "tema": "Patentes ou postos militares das Forças Armadas",
       "palavras": [
-        "Guarda",
-        "Lombada",
-        "Miolo",
-        "Orelha"
+        "Almirante",
+        "Coronel",
+        "Sargento",
+        "Tenente"
       ]
     },
     {
-      "tema": "Gírias que significam algo muito fácil",
+      "tema": "Grandezas e conceitos da Física",
       "palavras": [
-        "Baba",
-        "Canja",
-        "Sopa",
-        "Teta"
+        "Energia",
+        "Potência",
+        "Temperatura",
+        "Trabalho"
       ]
     }
   ],
-  "data": "2026-12-17"
+  "data": "2026-12-18"
 }
