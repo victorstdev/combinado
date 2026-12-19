@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Gírias brasileiras para algo excelente ou de qualidade",
+      "tema": "Partes da estrutura física de um livro",
       "palavras": [
-        "Bala",
-        "Fino",
-        "Joia",
-        "Massa"
+        "Capa",
+        "Lombada",
+        "Miolo",
+        "Orelha"
       ]
     },
     {
-      "tema": "Doces tradicionais brasileiros que também têm outros significados",
+      "tema": "Cortes tradicionais de carne bovina",
       "palavras": [
-        "Beijinho",
-        "Brigadeiro",
-        "Sonho",
-        "Suspiro"
+        "Cupim",
+        "Fraldinha",
+        "Lagarto",
+        "Patinho"
       ]
     },
     {
-      "tema": "Patentes ou postos militares das Forças Armadas",
+      "tema": "Municípios de Minas Gerais",
       "palavras": [
-        "Almirante",
-        "Coronel",
-        "Sargento",
-        "Tenente"
+        "Campanha",
+        "Formiga",
+        "Lavras",
+        "Passos"
       ]
     },
     {
-      "tema": "Grandezas e conceitos da Física",
+      "tema": "Palavras cujo significado muda com o gênero (o/a)",
       "palavras": [
-        "Energia",
-        "Potência",
-        "Temperatura",
-        "Trabalho"
+        "Capital",
+        "Grama",
+        "Moral",
+        "Rádio"
       ]
     }
   ],
-  "data": "2026-12-18"
+  "data": "2026-12-19"
 }
