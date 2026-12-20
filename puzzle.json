@@ -1,7 +1,25 @@
 {
   "grupos": [
     {
-      "tema": "Partes da estrutura física de um livro",
+      "tema": "Gírias para situação difícil ou problema",
+      "palavras": [
+        "Abacaxi",
+        "Bucha",
+        "Osso",
+        "Pepino"
+      ]
+    },
+    {
+      "tema": "Cortes de carne bovina",
+      "palavras": [
+        "Cupim",
+        "Lagarto",
+        "Músculo",
+        "Patinho"
+      ]
+    },
+    {
+      "tema": "Partes físicas da estrutura de um livro",
       "palavras": [
         "Capa",
         "Lombada",
@@ -10,32 +28,14 @@
       ]
     },
     {
-      "tema": "Cortes tradicionais de carne bovina",
+      "tema": "Gírias brasileiras para valores em dinheiro",
       "palavras": [
-        "Cupim",
-        "Fraldinha",
-        "Lagarto",
-        "Patinho"
-      ]
-    },
-    {
-      "tema": "Municípios de Minas Gerais",
-      "palavras": [
-        "Campanha",
-        "Formiga",
-        "Lavras",
-        "Passos"
-      ]
-    },
-    {
-      "tema": "Palavras cujo significado muda com o gênero (o/a)",
-      "palavras": [
-        "Capital",
-        "Grama",
-        "Moral",
-        "Rádio"
+        "Barão",
+        "Conto",
+        "Galo",
+        "Pau"
       ]
     }
   ],
-  "data": "2026-12-19"
+  "data": "2026-12-20"
 }
