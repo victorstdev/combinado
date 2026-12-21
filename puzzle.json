@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Gírias para situação difícil ou problema",
+      "tema": "Tipos de queijo populares no Brasil",
       "palavras": [
-        "Abacaxi",
-        "Bucha",
-        "Osso",
-        "Pepino"
+        "Canastra",
+        "Coalho",
+        "Prato",
+        "Reino"
       ]
     },
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Jogos tradicionais de cartas no Brasil",
       "palavras": [
-        "Cupim",
-        "Lagarto",
-        "Músculo",
-        "Patinho"
+        "Buraco",
+        "Sueca",
+        "Tranca",
+        "Truco"
       ]
     },
     {
-      "tema": "Partes físicas da estrutura de um livro",
+      "tema": "Capitais estaduais brasileiras que são substantivos comuns",
       "palavras": [
-        "Capa",
-        "Lombada",
-        "Miolo",
-        "Orelha"
+        "Natal",
+        "Palmas",
+        "Salvador",
+        "Vitória"
       ]
     },
     {
-      "tema": "Gírias brasileiras para valores em dinheiro",
+      "tema": "Coisas que possuem 'dentes'",
       "palavras": [
-        "Barão",
-        "Conto",
-        "Galo",
-        "Pau"
+        "Alho",
+        "Engrenagem",
+        "Pente",
+        "Serrote"
       ]
     }
   ],
-  "data": "2026-12-20"
+  "data": "2026-12-21"
 }
