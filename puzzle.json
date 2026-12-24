@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "PEIXES",
+      "tema": "Cortes de carne bovina",
       "palavras": [
-        "Namorado",
-        "Pintado",
-        "Espada",
-        "Traíra"
+        "Lagarto",
+        "Cupim",
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "ARMAS BRANCAS DE LÂMINA",
+      "tema": "Utensílios e suportes para pendurar roupas",
       "palavras": [
-        "Adaga",
-        "Florete",
-        "Punhal",
-        "Sabre"
+        "Arara",
+        "Cabide",
+        "Pregador",
+        "Mancebo"
       ]
     },
     {
-      "tema": "GÊNEROS LITERÁRIOS NARRATIVOS",
+      "tema": "Palavras que são palíndromos",
       "palavras": [
-        "Crônica",
-        "Fábula",
-        "Novela",
-        "Romance"
+        "Radar",
+        "Osso",
+        "Socos",
+        "Ovo"
       ]
     },
     {
-      "tema": "GÍRIAS BRASILEIRAS PARA DINHEIRO",
+      "tema": "Municípios de Minas Gerais",
       "palavras": [
-        "Barão",
-        "Conto",
-        "Pau",
-        "Pila"
+        "Formiga",
+        "Machado",
+        "Passos",
+        "Campanha"
       ]
     }
   ],
-  "data": "2026-12-22"
+  "data": "2026-12-24"
 }
