@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Peixes marinhos da costa brasileira",
       "palavras": [
-        "Lagarto",
-        "Cupim",
-        "Patinho",
-        "Peixinho"
+        "Espada",
+        "Galo",
+        "Namorado",
+        "Viola"
       ]
     },
     {
-      "tema": "Utensílios e suportes para pendurar roupas",
+      "tema": "Instrumentos de percussão",
       "palavras": [
-        "Arara",
-        "Cabide",
-        "Pregador",
-        "Mancebo"
+        "Caixa",
+        "Cuíca",
+        "Prato",
+        "Triângulo"
       ]
     },
     {
-      "tema": "Palavras que são palíndromos",
+      "tema": "Mudam de sentido ao alternar o gênero gramatical (o/a)",
       "palavras": [
-        "Radar",
-        "Osso",
-        "Socos",
-        "Ovo"
+        "Capital",
+        "Cura",
+        "Grama",
+        "Moral"
       ]
     },
     {
-      "tema": "Municípios de Minas Gerais",
+      "tema": "Municípios paulistas homônimos de palavras comuns",
       "palavras": [
-        "Formiga",
-        "Machado",
-        "Passos",
-        "Campanha"
+        "Cunha",
+        "Franca",
+        "Registro",
+        "Salto"
       ]
     }
   ],
-  "data": "2026-12-24"
+  "data": "2026-12-25"
 }
