@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Cortes bovinos com nomes de animais",
       "palavras": [
         "Cupim",
-        "Fraldinha",
         "Lagarto",
-        "Patinho"
+        "Patinho",
+        "Peixinho"
       ]
     },
     {
-      "tema": "Peças do jogo de xadrez",
+      "tema": "Coisas que possuem dentes",
       "palavras": [
-        "Bispo",
-        "Cavalo",
-        "Dama",
-        "Peão"
-      ]
-    },
-    {
-      "tema": "Doces populares que têm outros significados",
-      "palavras": [
-        "Beijinho",
-        "Bomba",
-        "Brigadeiro",
-        "Sonho"
+        "Alho",
+        "Engrenagem",
+        "Pente",
+        "Zíper"
       ]
     },
     {
       "tema": "Gírias brasileiras para dinheiro",
       "palavras": [
-        "Barão",
         "Cascalho",
+        "Conto",
         "Pau",
         "Prata"
       ]
+    },
+    {
+      "tema": "Termos técnicos de tipografia e diagramação",
+      "palavras": [
+        "Caixa",
+        "Corpo",
+        "Fonte",
+        "Sangria"
+      ]
     }
   ],
-  "data": "2026-12-27"
+  "data": "2026-12-28"
 }
