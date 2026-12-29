@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes bovinos com nomes de animais",
+      "tema": "Cortes de carne bovina",
       "palavras": [
         "Cupim",
         "Lagarto",
-        "Patinho",
-        "Peixinho"
+        "Músculo",
+        "Patinho"
       ]
     },
     {
-      "tema": "Coisas que possuem dentes",
+      "tema": "Peças e componentes automotivos",
       "palavras": [
-        "Alho",
-        "Engrenagem",
-        "Pente",
-        "Zíper"
+        "Bico",
+        "Borboleta",
+        "Burrinho",
+        "Vela"
       ]
     },
     {
-      "tema": "Gírias brasileiras para dinheiro",
+      "tema": "Golpes e movimentos em artes marciais",
       "palavras": [
-        "Cascalho",
-        "Conto",
-        "Pau",
-        "Prata"
+        "Chave",
+        "Gancho",
+        "Martelo",
+        "Tesoura"
       ]
     },
     {
-      "tema": "Termos técnicos de tipografia e diagramação",
+      "tema": "Modelos de calçados femininos",
       "palavras": [
-        "Caixa",
-        "Corpo",
-        "Fonte",
-        "Sangria"
+        "Anabela",
+        "Boneca",
+        "Plataforma",
+        "Rasteira"
       ]
     }
   ],
-  "data": "2026-12-28"
+  "data": "2026-12-29"
 }
