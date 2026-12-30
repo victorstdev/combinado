@@ -1,41 +1,41 @@
 {
   "grupos": [
     {
-      "tema": "Cortes de carne bovina",
+      "tema": "Cargos do clero católico",
       "palavras": [
-        "Cupim",
-        "Lagarto",
-        "Músculo",
-        "Patinho"
+        "Cardeal",
+        "Diácono",
+        "Padre",
+        "Papa"
       ]
     },
     {
-      "tema": "Peças e componentes automotivos",
+      "tema": "Peças do jogo de xadrez",
       "palavras": [
-        "Bico",
-        "Borboleta",
-        "Burrinho",
-        "Vela"
+        "Bispo",
+        "Cavalo",
+        "Peão",
+        "Torre"
       ]
     },
     {
-      "tema": "Golpes e movimentos em artes marciais",
+      "tema": "Cartas do baralho tradicional",
       "palavras": [
-        "Chave",
-        "Gancho",
-        "Martelo",
-        "Tesoura"
+        "Ás",
+        "Coringa",
+        "Rei",
+        "Valete"
       ]
     },
     {
-      "tema": "Modelos de calçados femininos",
+      "tema": "Palavras que completam a expressão '___ de Ferro'",
       "palavras": [
-        "Anabela",
-        "Boneca",
-        "Plataforma",
-        "Rasteira"
+        "Cortina",
+        "Dama",
+        "Homem",
+        "Mão"
       ]
     }
   ],
-  "data": "2026-12-29"
+  "data": "2026-12-30"
 }
